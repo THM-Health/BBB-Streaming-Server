@@ -23,7 +23,7 @@
     "ioredis": "^6.0.0",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
-    "puppeteer-core": "^25.18.1",
+    "puppeteer-core": "^25.19.0",
     "redis": "^6.3.1",
     "xvfb": "^0.4.0"
   }
