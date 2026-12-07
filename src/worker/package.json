@@ -10,7 +10,7 @@
   "keywords": [],
   "author": "",
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "@types/getenv": "^1.0.3",
     "@types/node": "^26.6.6",
     "@types/ws": "^8.18.1",
